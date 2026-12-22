@@ -1,0 +1,41 @@
+{
+  "active_objective": "10x",
+  "objectives": {
+    "4x": {
+      "magnification": 4,
+      "image_path": "calibration_images\\calib_4x.png",
+      "um_per_px": 1.3889,
+      "nm_per_px": 1388.9,
+      "resolution_um": 8.769,
+      "resolution_nm": 8769.0,
+      "target_label": "USAF 1951 G5-E6"
+    },
+    "10x": {
+      "magnification": 10,
+      "image_path": "calibration_images\\calib_10x.png",
+      "um_per_px": 0.601,
+      "nm_per_px": 601.0,
+      "resolution_um": 2.762,
+      "resolution_nm": 2762.0,
+      "target_label": "USAF 1951 G7-E4"
+    },
+    "40x": {
+      "magnification": 40,
+      "image_path": "calibration_images\\calib_40x.png",
+      "um_per_px": 0.1563,
+      "nm_per_px": 156.3,
+      "resolution_um": 2.192,
+      "resolution_nm": 2192.0,
+      "target_label": "USAF 1951 G7-E6"
+    },
+    "100x": {
+      "magnification": 100,
+      "image_path": "calibration_images\\calib_100x.png",
+      "um_per_px": 0.0577,
+      "nm_per_px": 57.7,
+      "resolution_um": 2.192,
+      "resolution_nm": 2192.0,
+      "target_label": "USAF 1951 G7-E6"
+    }
+  }
+}
